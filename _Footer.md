@@ -7,7 +7,7 @@ Phase I Video Proposal YouTube link: [https://www.youtube.com/watch?v=z1UcBopdAA
 
 Phase II [Written Proposal: Describe the problem and its aim, as well as how our database may help solve it](../tree/main/Docs/Projectproposal.pdf)
 
-Phase III uses an ER diagram to demonstrate the database model. 
+[Phase III uses an ER diagram to demonstrate the database model.](../tree/main/Docs/PhaseIII.pdf)
 
 Phase III: 
 
