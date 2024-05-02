@@ -17,7 +17,8 @@ The remaining views are listed in phase IV sql below.
 
 
 [Phase IV: Sql](../tree/main/Docs/sqlviewsphase4.pdf):  
-The sql views that we use to compile all the data into usable records.
+The sql views that we use to compile all the data into usable records.  
+
 [Final Report](../tree/main/Docs/FinalReport.pdf)
 
 [Final Overview and Demonstration Video](https://www.youtube.com/watch?v=vqPrjROE-oY)
