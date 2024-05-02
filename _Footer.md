@@ -5,7 +5,7 @@ Our method as a group of computer scientists was to examine the data and seek fo
 
 Phase I Video Proposal YouTube link: [https://www.youtube.com/watch?v=z1UcBopdAA0](https://www.youtube.com/watch?v=z1UcBopdAA0)
 
-Phase II [Written Proposal: Describe the problem and its aim, as well as how our database may help solve it](/tree/main/Docs/Projectproposal.pdf)
+Phase II [Written Proposal: Describe the problem and its aim, as well as how our database may help solve it](../tree/main/Docs/Projectproposal.pdf)
 
 Phase III uses an ER diagram to demonstrate the database model. 
 
